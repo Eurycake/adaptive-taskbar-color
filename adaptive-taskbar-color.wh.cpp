@@ -15,8 +15,7 @@
 
 Draws a colored strip directly behind the Windows taskbar that dynamically
 matches the edge color of the currently focused maximized window. Designed to
-pair with most taskbar themes from **Windows 11 Taskbar Styler** as well as
-the default Windows 11 taskbar.
+pair with most taskbar themes from **Windows 11 Taskbar Styler**.
 
 ## Preview
 

@@ -1,6 +1,6 @@
 # Adaptive Taskbar Color
 
-A [Windhawk](https://windhawk.net/) mod that draws a colored strip directly behind the Windows taskbar to dynamically match the edge color of the currently focused maximized window. Designed to pair with most taskbar themes from **Windows 11 Taskbar Styler** as well as the default Windows 11 taskbar.
+A [Windhawk](https://windhawk.net/) mod that draws a colored strip directly behind the Windows taskbar to dynamically match the edge color of the currently focused maximized window. Designed to pair with most taskbar themes from **Windows 11 Taskbar Styler**.
 
 ## Preview
 
