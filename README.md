@@ -26,7 +26,7 @@ A [Windhawk](https://windhawk.net/) mod that draws a colored strip directly behi
 
 ## Performance, RAM & Power Usage
 - **RAM**: Negligible (~1–2 MB total, using a single reused ~100–250 KB capture buffer depending on monitor width and DPI).
-- **CPU / GPU**: Event-driven and adaptive. When no window is maximized, the poll timer is **completely off** (0 wakeups). While a maximized window is active, it polls at 16 ms only during active transitions or color changes (e.g., scrolling) and automatically drops to a low 200 ms steady poll once the color settles.
+- **CPU / GPU**: Event-driven and adaptive. When no window is maximized, the poll timer is **completely off** (no periodic polling or screen capture). While a maximized window is active, it polls at 16 ms only during active transitions or color changes (e.g., scrolling) and automatically drops to a low 200 ms steady poll once the color settles.
 - **Power / Battery**: Minimal impact on both desktop and battery-powered laptops thanks to zero idle polling when unmaximized and low steady polling on static maximized windows.
 
 ## Installation
